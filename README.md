@@ -238,7 +238,7 @@ Expected performance (Phi-2):
 
 ## 📂 Resources
 
-* [Final 800k Dataset](https://huggingface.co/datasets/amal-abed/combined_dataset)
+* [Final 800k Dataset](https://huggingface.co/datasets/AutoML-org/SyntheticCode-800K)
 * [Filtered DCLM-Baseline](https://huggingface.co/datasets/ivlu2000/dclm-baseline-fasttext)
 * [Refined Dataset](https://huggingface.co/datasets/ivlu2000/dclm-refined-tested)
 
